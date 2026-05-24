@@ -15,5 +15,5 @@ I specialize in bridging the gap between advanced machine learning research and 
 * **Development:** Python, Flask, Streamlit
 * **Domain Expertise:** Fintech, Conversational AI, Automated Workflows
 
-📫 **Connect with me on LinkedIn:** [Insert your LinkedIn URL]
+📫 **Connect with me on LinkedIn:** https://www.linkedin.com/in/hariharan-iyer-912332b4/
 🌍 **Based in:** Indore, MP, India
